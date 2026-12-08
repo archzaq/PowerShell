@@ -1,0 +1,5 @@
+Name,Prefix,OUPath
+Library - Staff,LIB,"OU=Staff"
+Library - Public,LIBP,"OU=Public"
+Business School - Labs,BUSL,"OU=Labs"
+ITS - Staff,ITS,"OU=Staff"
